@@ -1,0 +1,26 @@
+
+100 Days of DSA
+
+Day:1-13---->Learn Any Language(Syntax,variables,datatypes,funtions,oops)
+
+Day:14-15--->Time Complexity and Space Complexity
+
+Day:16-35--->Basic DSA like Arrays,LinkedList,Stack,Queue
+
+Day:36-55--->Searching & Sorting techniques,Hash Tables,Heaps,Maps
+
+Day:56-70--->Problems on Math,String,Greedy,SlidingWindow
+
+Day:70-75--->Backtracking & Recurssion(important)
+
+Day75-100--->DynamicProgramming,Tress,Graphs,Bitmaps
+
+Websites:
+Codechef
+geeksandgeeks
+leetcode
+codestudio
+interviewlist
+Freecodecamp
+W3schools
+tutorialspoint
